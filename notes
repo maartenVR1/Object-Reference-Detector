@@ -1,0 +1,5 @@
+- gebruik webcam voor video feed
+- encodeer video feed op een manier naar 2D matrix met floats
+- encodeer referentie fotos naar zelfde grootte van matrix met floats
+- gebruik support vector machines ofzo voor de verschillende fotos te vergelijken met de video feed (30fps ofzo)
+    - bereken een match score en boven een bepaalde drempel van score moet referentiefoto die hoogste scoort op scherm komen
